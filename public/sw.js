@@ -1,6 +1,6 @@
 // Minimal service worker — caches the app shell so it opens reliably
 // even on a flaky connection. Not a full offline data solution.
-const CACHE_NAME = "dca-shell-v5";
+const CACHE_NAME = "dca-shell-v6";
 const SHELL_FILES = ["/", "/index.html", "/manifest.json"];
 
 self.addEventListener("install", (event) => {
@@ -64,7 +64,7 @@ self.addEventListener("fetch", (event) => {
 self.addEventListener("push", (event) => {
   let data = {};
   try { data = event.data ? event.data.json() : {}; } catch { data = { body: event.data && event.data.text() }; }
-  const title = data.title || "Drug Court App";
+  const title = data.title || "R3COVER";
   event.waitUntil(
     self.registration.showNotification(title, {
       body: data.body || "",

@@ -1,4 +1,4 @@
-# The Drug Court App — PWA Starter
+# R3COVER (formerly The Drug Court App) — PWA Starter
 
 This is a real, standalone codebase (not a chat artifact) that installs as a
 home-screen app on both iPhone and Android via "Add to Home Screen" — no

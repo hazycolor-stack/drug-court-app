@@ -1,6 +1,6 @@
 {
-  "name": "The Drug Court App",
-  "short_name": "Drug Court App",
+  "name": "R3COVER",
+  "short_name": "R3COVER",
   "description": "Meeting tracking, sobriety counter, phase progress, and community support for drug court participants.",
   "start_url": "/",
   "scope": "/",

@@ -110,7 +110,7 @@ export default async function handler(req, res) {
   }
 
   const payload = {
-    title: TITLES[post.category] ? TITLES[post.category](post) : "Drug Court App",
+    title: TITLES[post.category] ? TITLES[post.category](post) : "R3COVER",
     body: post.body.length > 180 ? post.body.slice(0, 177) + "…" : post.body,
     tag: `announcement-${post.id}`,
     url: "/?tab=profile",
