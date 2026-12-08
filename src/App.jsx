@@ -1814,7 +1814,7 @@ function NotificationsCard({ userId }) {
       setOn(true);
     } catch (e) {
       setError(e.message === "denied" || permission() === "denied"
-        ? "Alerts are blocked. Open your phone's Settings → Notifications → Drug Court App, turn on Allow Notifications and Sounds, then try again."
+        ? "Alerts are blocked. Open your phone's Settings → Notifications → R3COVER, turn on Allow Notifications and Sounds, then try again."
         : "Couldn't turn on alerts. Try again.");
     } finally {
       setBusy(false);
@@ -2405,7 +2405,7 @@ export default function App() {
         {/* Header */}
         <div style={{ padding: "22px 18px 14px", position: "sticky", top: 0, background: C.paper, zIndex: 5, borderBottom: `1px solid ${C.line}` }}>
           <div style={{ fontFamily: HELV, fontSize: 11, letterSpacing: 2, color: C.gold, fontWeight: 700 }}>ONE DAY AT A TIME</div>
-          <div style={{ fontFamily: HELV, fontSize: 26, fontWeight: 700, color: C.ink }}>The Drug Court App</div>
+          <div style={{ fontFamily: HELV, fontSize: 26, fontWeight: 700, color: C.ink }}>R3COVER</div>
         </div>
 
         {/* Content */}
